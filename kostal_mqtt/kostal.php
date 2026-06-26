@@ -157,16 +157,16 @@ function ha_set_sensor(string $entity_id, $value, string $unit, string $name, st
 // =============================================================================
 // Sensoren in HA setzen
 // =============================================================================
-ha_set_sensor('sensor.kostal_volt_string_a',    $voltstring1,    'V',   'Kostal Volt String A',    $ha_url, $ha_token);
-ha_set_sensor('sensor.kostal_strom_string_a',   $stromstring1,   'A',   'Kostal Strom String A',   $ha_url, $ha_token);
-ha_set_sensor('sensor.kostal_volt_string_b',    $voltstring2,    'V',   'Kostal Volt String B',    $ha_url, $ha_token);
-ha_set_sensor('sensor.kostal_strom_string_b',   $stromstring2,   'A',   'Kostal Strom String B',   $ha_url, $ha_token);
-ha_set_sensor('sensor.kostal_leistung_phase_a', $leistungphase1, 'W',   'Kostal Leistung Phase A', $ha_url, $ha_token);
-ha_set_sensor('sensor.kostal_leistung_phase_b', $leistungphase2, 'W',   'Kostal Leistung Phase B', $ha_url, $ha_token);
-ha_set_sensor('sensor.kostal_leistung_phase_c', $leistungphase3, 'W',   'Kostal Leistung Phase C', $ha_url, $ha_token);
-ha_set_sensor('sensor.kostal_wechselrichter',   $aktuellwatt,    'W',   'Kostal Gesamtleistung',   $ha_url, $ha_token);
-ha_set_sensor('sensor.kostal_gesamt_energie',   $totalwatt,      'kWh', 'Kostal Gesamtenergie',    $ha_url, $ha_token);
-ha_set_sensor('sensor.kostal_tag_energie',      $tagwatt,        'kWh', 'Kostal Tagesenergie',     $ha_url, $ha_token);
+ha_set_sensor('sensor.kostal_eu_volt_string_a',    $voltstring1,    'V',   'Kostal Volt String A',    $ha_url, $ha_token);
+ha_set_sensor('sensor.kostal_eu_strom_string_a',   $stromstring1,   'A',   'Kostal Strom String A',   $ha_url, $ha_token);
+ha_set_sensor('sensor.kostal_eu_volt_string_b',    $voltstring2,    'V',   'Kostal Volt String B',    $ha_url, $ha_token);
+ha_set_sensor('sensor.kostal_eu_strom_string_b',   $stromstring2,   'A',   'Kostal Strom String B',   $ha_url, $ha_token);
+ha_set_sensor('sensor.kostal_eu_leistung_phase_a', $leistungphase1, 'W',   'Kostal Leistung Phase A', $ha_url, $ha_token);
+ha_set_sensor('sensor.kostal_eu_leistung_phase_b', $leistungphase2, 'W',   'Kostal Leistung Phase B', $ha_url, $ha_token);
+ha_set_sensor('sensor.kostal_eu_leistung_phase_c', $leistungphase3, 'W',   'Kostal Leistung Phase C', $ha_url, $ha_token);
+ha_set_sensor('sensor.kostal_eu_wechselrichter',   $aktuellwatt,    'W',   'Kostal Gesamtleistung',   $ha_url, $ha_token);
+ha_set_sensor('sensor.kostal_eu_gesamt_energie',   $totalwatt,      'kWh', 'Kostal Gesamtenergie',    $ha_url, $ha_token);
+ha_set_sensor('sensor.kostal_eu_tag_energie',      $tagwatt,        'kWh', 'Kostal Tagesenergie',     $ha_url, $ha_token);
 
 // Logdatei
 if ($aktuellwatt > 0) {
