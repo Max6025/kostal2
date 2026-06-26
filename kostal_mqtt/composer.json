@@ -1,0 +1,4 @@
+{
+    "name": "local/kostal-mqtt",
+    "description": "Kostal PV Wechselrichter -> Home Assistant REST API Bridge"
+}
