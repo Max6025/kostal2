@@ -6,7 +6,7 @@ require __DIR__ . '/vendor/autoload.php';
 // =============================================================================
 $ha_url    = 'http://192.168.1.155:8123';
 $ha_token  = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiIxMzJiMDZhOTU4MDA0YTQ5YWFjY2FhNmE0YTQ3YmZhOSIsImlhdCI6MTc4MjUwMjM3MSwiZXhwIjoyMDk3ODYyMzcxfQ.1V2ye4fwI3URw1x8DY4qjwXz_pWR2jvTujc4Ug_ZDBQ';
-$url       = 'http://pvserver:-@192.168.1.28';
+$url       = 'http://pvserver:Veronika99@192.168.1.28';
 $timeout   = 10;
 
 $remove = array('<', '/', 'd', 't', '>');
