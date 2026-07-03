@@ -1,4 +1,8 @@
-# Changelog – Kostal PV MQTT Add-on
+# Changelog – Kostal PV Add-on
+
+## 3.0.1
+- Addon umbenannt von "Kostal PV MQTT" zu "Kostal PV"
+- build.json hinzugefügt für automatische Update-Erkennung in HA
 
 ## 3.0.0
 - Einstellbares Abfrageintervall in Minuten (Standard: 5)
