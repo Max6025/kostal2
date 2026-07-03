@@ -1,5 +1,8 @@
 # Changelog – Kostal PV Add-on
 
+## 3.0.2
+- Dockerfile Fix: php:8.2-cli-alpine direkt verwendet (build.json entfernt)
+
 ## 3.0.1
 - Addon umbenannt von "Kostal PV MQTT" zu "Kostal PV"
 - build.json hinzugefügt für automatische Update-Erkennung in HA
@@ -31,6 +34,3 @@
 - Erstes Release
 - Kostal Wechselrichter HTML-Parsing
 - MQTT Publishes für alle Werte
-
-## 3.0.2
-- Dockerfile Fix: php:8.2-cli-alpine statt Alpine+apk (build.json entfernt)
