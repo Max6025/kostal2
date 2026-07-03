@@ -1,9 +1,6 @@
-ARG BUILD_FROM
-FROM ${BUILD_FROM}
+FROM php:8.2-cli-alpine
 
-RUN apk add --no-cache php82 php82-curl php82-json
-
-RUN ln -sf /usr/bin/php82 /usr/bin/php
+RUN apk add --no-cache curl
 
 WORKDIR /app
 COPY kostal.php /app/kostal.php

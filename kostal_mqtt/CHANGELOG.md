@@ -31,3 +31,6 @@
 - Erstes Release
 - Kostal Wechselrichter HTML-Parsing
 - MQTT Publishes für alle Werte
+
+## 3.0.2
+- Dockerfile Fix: php:8.2-cli-alpine statt Alpine+apk (build.json entfernt)
