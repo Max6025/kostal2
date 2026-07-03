@@ -1,7 +1,17 @@
 #!/bin/sh
 
-# Interval aus HA Add-on Optionen lesen (Standard: 5 Minuten)
-INTERVAL=$(bashio::config 'interval' 2>/dev/null || echo "5")
+# Interval aus HA Options-Datei lesen (/data/options.json)
+OPTIONS_FILE="/data/options.json"
+
+if [ -f "$OPTIONS_FILE" ]; then
+    INTERVAL=$(cat "$OPTIONS_FILE" | grep -o '"interval":[0-9]*' | grep -o '[0-9]*')
+fi
+
+# Fallback auf 5 wenn leer
+if [ -z "$INTERVAL" ] || [ "$INTERVAL" -lt 1 ] 2>/dev/null; then
+    INTERVAL=5
+fi
+
 SLEEP=$((INTERVAL * 60))
 
 echo "[Kostal] Gestartet - Abfrageintervall: ${INTERVAL} Minuten"

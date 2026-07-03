@@ -1,6 +1,6 @@
 name: "Kostal PV"
 description: "Liest Daten vom Kostal Wechselrichter und sendet sie an Home Assistant"
-version: "3.0.2"
+version: "3.0.3"
 slug: "kostal_mqtt"
 init: false
 startup: "application"

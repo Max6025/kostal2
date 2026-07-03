@@ -1,5 +1,8 @@
 # Changelog – Kostal PV Add-on
 
+## 3.0.3
+- Fix: Abfrageintervall wird jetzt korrekt aus /data/options.json gelesen
+
 ## 3.0.2
 - Dockerfile Fix: php:8.2-cli-alpine direkt verwendet (build.json entfernt)
 
